@@ -1,0 +1,4 @@
+originalRef,lineRef,carrier,period,status,settledMinor,currency
+DCS-1,PR-016,HL,2027-03,PAID,13300,XME
+DCS-2,PR-017,HL,2027-03,PAID,700,XME
+DCS-3,PR-018,HL,2027-03,PENDING,0,XME

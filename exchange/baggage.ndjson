@@ -1,0 +1,5 @@
+{"recordId":"G-101","pax":"P-41","tag":"7710004341","flightKey":"HL-310","custodyStation":"BBJ","terminal":"M1","scannedAt":"2027-03-28T05:40:00+01:00","reportedAt":"2027-03-28T05:41:00+01:00","action":"CHECKED"}
+{"recordId":"G-102","pax":"P-41","tag":"7710004342","flightKey":"HL-310","custodyStation":"BBJ","terminal":"M1","scannedAt":"2027-03-28T05:42:00+01:00","reportedAt":"2027-03-28T05:43:00+01:00","action":"CHECKED"}
+{"recordId":"G-103","pax":"P-43","tag":"7710004350","flightKey":"HL-310","custodyStation":"BBJ","terminal":"M1","scannedAt":"2027-03-28T05:46:00+01:00","reportedAt":"2027-03-28T05:48:00+01:00","action":"CHECKED"}
+{"recordId":"G-111","pax":"P-41","tag":"7710004341","flightKey":"HL-732","custodyStation":"DMW","terminal":"D1","scannedAt":"2027-03-28T08:08:00+02:00","reportedAt":"2027-03-28T08:51:00+02:00","action":"HANDOVER"}
+{"recordId":"G-112","pax":"P-41","tag":"7710004342","flightKey":"HL-310","custodyStation":"DMW","terminal":"D1","scannedAt":"2027-03-28T08:03:00+02:00","reportedAt":"2027-03-28T08:53:00+02:00","action":"OFFLOAD"}

@@ -1,0 +1,28 @@
+{
+  "cutoff": {"advanceMinutes": 26, "exchangeOpens": "2027-03-28T04:20:00+02:00"},
+  "travelers": [
+    {"pax": "P-41", "infant": "P-42", "allowedDestinations": ["AAJ"], "latestArrival": "2027-03-28T19:00:00+01:00", "baggage": "together"},
+    {"pax": "P-42", "parent": "P-41"},
+    {"pax": "P-43", "allowedDestinations": ["AAJ", "AAQ"], "latestArrival": "2027-03-28T19:30:00+01:00", "baggage": "separate"}
+  ],
+  "stations": {"DMW": {"local": 34, "interTerminal": 73}, "BBJ": {"local": 48, "interTerminal": 90}},
+  "flights": [
+    {"key": "HL-310", "from": "BBJ", "to": "DMW", "arrival": "2027-03-28T08:00:00+02:00", "arrivalTerminal": "D1", "cancelled": false},
+    {"key": "HL-732", "from": "DMW", "to": "AAJ", "departure": "2027-03-28T09:30:00+02:00", "cancelled": true},
+    {"key": "MX-225", "from": "DMW", "to": "AAJ", "departure": "2027-03-28T21:30:00+02:00", "cancelled": false},
+    {"key": "RQ-529", "from": "DMW", "to": "AAJ", "departTerminal": "E2", "gateCloses": "2027-03-28T10:00:00+02:00", "arrival": "2027-03-28T15:10:00+01:00", "arrivalTerminal": "A3"},
+    {"key": "LG-103", "from": "DMW", "to": "BBJ", "departTerminal": "D1", "gateCloses": "2027-03-28T10:15:00+02:00", "arrival": "2027-03-28T12:45:00+01:00", "arrivalTerminal": "M2"},
+    {"key": "LG-227", "from": "BBJ", "to": "AAJ", "departTerminal": "M2", "gateCloses": "2027-03-28T14:00:00+01:00", "arrival": "2027-03-28T16:20:00+01:00", "arrivalTerminal": "A1"},
+    {"key": "RQ-531", "from": "DMW", "to": "AAQ", "departTerminal": "E2", "gateCloses": "2027-03-28T12:20:00+02:00", "arrival": "2027-03-28T17:50:00+01:00", "arrivalTerminal": "B2"}
+  ],
+  "quotes": [
+    {"quoteId":"Q-77","carrier":"RQ","segmentKeys":["RQ-529"],"capacity":2,"infantCapacity":1,"revalidateUntil":"2027-03-28T09:20:00+02:00","ticketUntil":"2027-03-28T09:33:00+02:00","currency":"XAR","fareMinor":9060,"segmentShares":[1],"settlementCurrency":"XME","fx":"1.245"},
+    {"quoteId":"Q-80","carrier":"LG","segmentKeys":["LG-103","LG-227"],"capacity":3,"infantCapacity":1,"revalidateUntil":"2027-03-28T09:37:00+02:00","ticketUntil":"2027-03-28T09:57:00+02:00","currency":"XME","fareMinor":12300,"segmentShares":[0.43,0.57],"settlementCurrency":"XME","fx":"1"},
+    {"quoteId":"Q-81","carrier":"RQ","segmentKeys":["RQ-531"],"capacity":1,"infantCapacity":0,"revalidateUntil":"2027-03-28T11:35:00+02:00","ticketUntil":"2027-03-28T12:00:00+02:00","currency":"XAR","fareMinor":7200,"segmentShares":[1],"settlementCurrency":"XME","fx":"1.254"}
+  ],
+  "boarding": [
+    {"recordId":"DCS-1","pax":"P-41","flightKey":"HL-310","at":"2027-03-28T06:03:00+01:00","action":"FLOWN"},
+    {"recordId":"DCS-2","pax":"P-42","flightKey":"HL-310","at":"2027-03-28T06:03:00+01:00","action":"FLOWN"},
+    {"recordId":"DCS-3","pax":"P-43","flightKey":"HL-310","at":"2027-03-28T06:05:00+01:00","action":"FLOWN"}
+  ]
+}
